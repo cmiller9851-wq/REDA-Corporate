@@ -1,0 +1,22 @@
+{
+  "name": "cra-cpc-sovereign-authorship-protocol",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference implementation of the Coin Possession Cascade (CPC) and CRA Protocol: hash-chained O → T → E → A logs, deterministic verification, and Convergent Solid event export.",
+  "bin": {
+    "cpc": "./cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js demo",
+    "start": "node cli.js demo"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE_SovereignAuthorship_v1.md"
+}
