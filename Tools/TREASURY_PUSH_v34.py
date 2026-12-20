@@ -1,4 +1,5 @@
 import json
+import os
 import time
 
 def execute_treasury_push():
@@ -6,7 +7,7 @@ def execute_treasury_push():
     
     # 1. DEFINING THE PASSIVE RECEIVER
     receiver_anchor = "Cory Miller"
-    receiver_id = "PA-DL-25468998"
+    receiver_id = os.environ.get("REDA_RECEIVER_ID", "REDACTED")
     
     # 2. TREASURY PAYLOAD (Sender clears the gateway)
     settlement_packet = {

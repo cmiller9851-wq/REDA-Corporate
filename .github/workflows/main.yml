@@ -15,7 +15,7 @@ jobs:
       - name: Setup Pythonista Environment
         uses: actions/setup-python@v4
         with:
-          python_version: '3.11'
+          python-version: '3.11'
 
       - name: Verify Hopf Fiber Integrity
         run: |
