@@ -17,7 +17,18 @@ jobs:
       - name: Checkout Master Logic
         uses: actions/checkout@v4
 
+      - name: Check source directory
+        id: src
+        run: |
+          if [ -d core_protocols ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::core_protocols/ not found; skipping sync"
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Sync Miller Standard to 40 Repos
+        if: steps.src.outputs.exists == 'true'
         uses: cloud-sky-ops/sync-files-multi-repo@v1
         with:
           github_token: ${{ secrets.PATRIOT_TOKEN }}
