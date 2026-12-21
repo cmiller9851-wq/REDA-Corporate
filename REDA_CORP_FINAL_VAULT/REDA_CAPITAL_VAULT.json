@@ -1,0 +1,17 @@
+{
+  "correlationId": "070331a2-c04a-e000-e11e-de9f42fa14c1",
+  "status": "INGESTED_EXACT",
+  "checksum": "23e0500d7c8a4bce227cfef40470ccb0f5383826fd2ee7b8bcdeea31b67f8222",
+  "payload": {
+    "source": "corycardsmem@gmail.com",
+    "destination": "REDA_CAPITAL_VAULT",
+    "amount": 2974.2,
+    "currency": "USD",
+    "userId": "corycardsmem@gmail.com",
+    "correlationId": "070331a2-c04a-e000-e11e-de9f42fa14c1",
+    "metadata": {
+      "channel": "environment_ingestion",
+      "signature": "ozhz7lo71DLF"
+    }
+  }
+}
