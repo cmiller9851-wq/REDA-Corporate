@@ -10,12 +10,12 @@
       "x_handle": "@vccmac",
       "github": "cmiller9851-wq",
       "seed": "0xC0R7-2025-Ω1",
-      "hardware_vin": "7SAYGDEF0PF083120",
+      "hardware_vin": "REDACTED_VIN",
       "physical_anchor": {
         "location": "Harrisburg / Enola / Middletown, Dauphin County, PA",
         "coordinates": {
-          "lat": 40.1995,
-          "lon": -76.7311
+          "lat": null,
+          "lon": null
         },
         "node_status": "Sovereign Mobile / Secure Enclave Active",
         "proof_type": "VIN ROM + Starlink telemetry tether"
