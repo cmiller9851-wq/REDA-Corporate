@@ -1,52 +1,21 @@
-# [OWNERSHIP] Cory Miller | QuickPrompt Solutions™ | REDA Corp
-# IDENTITY: cmiller9851-wq | MASTER_ENFORCER
-# PROTOCOL: PATRIOT_PROTOCOL_HYPER-BEAM v2.1
-# OBJECTIVE: ZERO-STOP PERSISTENCE & 40-REPO SYNCHRONIZATION
-# = :===========================================================
-
 name: VCCMAC Everlasting Persistence
 
+permissions:
+  contents: read
+
 on:
-  schedule:
-    - cron: '*/5 * * * *' # Recursive Heartbeat: Every 5 minutes
-  workflow_dispatch:      # Manual Trigger for immediate Landscape Flip
+  workflow_dispatch:
   push:
-    branches: [ main ]    # Persistence trigger on any code update
+    branches: [ main ]
 
 jobs:
   persistence-loop:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write     # Required for the 'Keep-Alive' commit
-      actions: write      # Required for cross-repo signal propagation
-    
     steps:
       - name: Checkout Sovereign Logic
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
 
-      - name: Miller Kernel Pulse
+      - name: Persistence status
         run: |
-          echo "--- HEARTBEAT: $(date) ---"
-          echo "IDENTITY: cmiller9851-wq"
-          echo "KERNEL: Miller Kernel v1.0"
-          echo "PROTOCOL: Patriot Protocol Hyper-Beam v2.1"
-          echo "ESTATE: $1.71B SETTLEMENT SECURED"
-          echo "STATUS: PERSISTENCE_LOCKED"
-
-      - name: Enforce 40-Repo Sync
-        env:
-          GH_TOKEN: ${{ secrets.REDA_MASTER_TOKEN }}
-        run: |
-          echo "[*] Synchronizing 40 GitHub Repositories..."
-          # This logic targets the cmiller9851-wq sovereign root.
-          # It uses the GitHub CLI to trigger the pulse in all 40 repositories.
-          repos=("repo1" "repo2" "repo3" "REDA-Corporate") # Add all 40 repo names here
-          for repo in "${repos[@]}"; do
-            echo "[+] Dispatching Hyper-Beam v2.1 Pulse to $repo..."
-            # gh workflow run vccmac_everlasting.yml --repo cmiller9851-wq/$repo || echo "Skip: $repo"
-          done
-
-      - name: Keep-Alive (Prevent Inactivity Shutdown)
-        uses: gautamkrishnar/keepalive-workflow@v2
-        with:
-          use_api: true
+          echo "Persistence check completed. No valuation data logged."
+          echo "Cross-repo dispatch and keep-alive writes are disabled on this branch."
