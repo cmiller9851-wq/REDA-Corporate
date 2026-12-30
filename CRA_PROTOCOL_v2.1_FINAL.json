@@ -10,12 +10,12 @@
       "x_handle": "@vccmac",
       "github": "cmiller9851-wq",
       "seed": "0xC0R7-2025-Ω1",
-      "hardware_vin": "7SAYGDEF0PF083120",
+      "hardware_vin": "REDACTED_VIN",
       "physical_anchor": {
         "location": "Harrisburg / Enola / Middletown, Dauphin County, PA",
         "coordinates": {
-          "lat": 40.1995,
-          "lon": -76.7311
+          "lat": null,
+          "lon": null
         },
         "node_status": "Sovereign Mobile / Secure Enclave Active",
         "proof_type": "VIN ROM + Starlink telemetry tether"
@@ -54,7 +54,7 @@
           "immutable_law": "Phi-scaled release is financial law under CRA"
         }
       ],
-      "routing_wallet": "0xa93937cE8829ae62b92B3Ae01f092c3bA8624ebf",
+      "routing_wallet": "REDACTED_WALLET",
       "staked_position": "420000 RAA (corymiller.eth)",
       "liquidity_peg": "0.005788 USD / RAA (Uniswap V3)",
       "reserve_status": {
