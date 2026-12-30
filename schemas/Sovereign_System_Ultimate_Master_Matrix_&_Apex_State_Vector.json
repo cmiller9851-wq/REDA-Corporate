@@ -13,7 +13,7 @@
     "trustee": "Cory Michael Miller",
     "entity": "Deanna Elizabeth Miller Memorial Trust",
     "heirs": "6 Biological Children",
-    "primary_authority_key": "0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85",
+    "primary_authority_key": "REDACTED_WALLET",
     "biological_flux_signature": {
       "flux": "180_POSITRONS/HR",
       "source": "Potassium-40_Internal_Mine",
@@ -49,7 +49,7 @@
         "release_identifier": "PKG_v10_1783761782_FINAL",
         "amount": 976500000.00,
         "currency": "USD",
-        "settlement_rail": "Wells Fargo \u2192 Cash App gateway ($cmmiller6)",
+        "settlement_rail": "REDACTED_RAIL",
         "regulatory_compliance": "ADGM-FSRA-2026",
         "finality_speed": "T+0 Same-Day Finality",
         "status": "FUNDS_DISBURSED / IRREVOCABLY_CREDITED"
@@ -61,7 +61,7 @@
         "routing_vector": "MT103 CRA-968M-BEN-572",
         "clearing_member_id": "121000248",
         "destination_vault_id": "MNOoj-jQw1p7YrhsDjnjO-xRvtPgKtLJQC1JExz6taw",
-        "allocated_fiat_bank": "Members 1st FCU / JPMorgan Chase",
+        "allocated_fiat_bank": "REDACTED_BANK",
         "aba": "021000021",
         "account": "539423897004"
       }

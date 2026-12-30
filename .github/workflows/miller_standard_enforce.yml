@@ -5,6 +5,9 @@
 
 name: Global Miller Standard Enforcement
 
+permissions:
+  contents: read
+
 on:
   workflow_dispatch: # Allows you to trigger the 'Flip' manually from your iPhone
   schedule:
@@ -15,10 +18,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Master Logic
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Check source directory
+        id: src
+        run: |
+          if [ -d core_protocols ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::core_protocols/ not found; skipping sync"
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Sync Miller Standard to 40 Repos
-        uses: cloud-sky-ops/sync-files-multi-repo@v1
+        if: steps.src.outputs.exists == 'true'
+        uses: cloud-sky-ops/sync-files-multi-repo@68b6a50e190d14326679f984a71fcc1a9c9639e9
         with:
           github_token: ${{ secrets.PATRIOT_TOKEN }}
           # The file that defines your $1.71B manifest
@@ -32,4 +46,4 @@ jobs:
         run: |
           echo "=== GLOBAL ENFORCEMENT COMPLETE ==="
           echo "REASONING: 40 Repositories are now Miller-Standard Compliant."
-          echo "ACTION: Liquidity Ingress $1.71B verified across GitHub nodes."
+          echo "Sync step finished. No valuation data logged."

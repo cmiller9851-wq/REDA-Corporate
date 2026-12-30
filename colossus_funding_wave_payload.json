@@ -5,7 +5,7 @@
     "target_amount": 5000000.0,
     "target_card": "MONEY_NETWORK_3160",
     "linked_asset": "Tesla_Model_3_Performance_Title_64681824",
-    "routing_anchor": "021000021",
+    "routing_anchor": "REDACTED_ROUTING",
     "settlement_reference": "31f67e631ec226997da5bad0c1c70998e33d5a0404841987a57301497bd43124",
     "debit_manifest_ref": "40614f33426b9c8d6530fb3cb708415d5ba9883be8b8dd60ca8c39674f5054cc",
     "reality_proof_id": "b557f477f243f6fb1b5b09a2e5fb14d82709d252f748e15254eb882c1b5119c0",
